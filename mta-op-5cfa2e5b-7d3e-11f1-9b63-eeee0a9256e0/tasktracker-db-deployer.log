@@ -1,0 +1,432 @@
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:19.974449] Updated app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:20.065693] Updating process: "web" (STDOUT, API)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:29.453477] Uploading app package for app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 (STDOUT, API)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:29.625226] Updated app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:39.575404] Creating build for app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 (STDOUT, API)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:40.142351] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:40.192497] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:40.192621] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:41.065357] Security group rules were updated (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:41.372729] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.058157] Downloading app package... (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.058224] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.165408] Downloaded build artifacts cache (217B) (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.532173] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.678957] -----> Nodejs Buildpack version 1.9.2 (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.869340] -----> Bootstrapping python (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.869373] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.869380] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765680] -----> Installing binaries (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765717] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765723] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765728] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765743] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 07 11 15:37:49.486#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38259#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765907] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.450951] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.451002] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.451156] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.875585] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.875676] -----> Creating runtime environment (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877582] NODE_ENV=production (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877643] NODE_HOME=/tmp/contents1206866526/deps/0/node (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877696] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877736] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877775] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877813] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877848] -----> Building dependencies (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877886] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877919] Rebuilding any native modules (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:51.470303] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:51.535719] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.082339] up to date in 457ms (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.082812] 4 packages are looking for funding (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.082952] run `npm fund` for details (STDOUT, STG)#
+#2026 07 11 15:37:59.476#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38271#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.809523] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.692872] Exit status 0 (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.692961] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.693020] Uploading droplet... (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.693058] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.716560] Uploaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:03.509065] Creating droplet for app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 (STDOUT, API)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.575501] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.599354] Uploading complete (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.910880] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.910940] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.959385] Staging complete for build 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, API)#
+#2026 07 11 15:38:09.564#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-14577#
+[PollStageAppStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:07.665581] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:19.974449] Updated app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:20.065693] Updating process: "web" (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:29.453477] Uploading app package for app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:29.625226] Updated app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:39.575404] Creating build for app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:40.142351] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:40.192497] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:40.192621] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:41.065357] Security group rules were updated (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:41.372729] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.058157] Downloading app package... (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.058224] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.165408] Downloaded build artifacts cache (217B) (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.532173] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.678957] -----> Nodejs Buildpack version 1.9.2 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.869340] -----> Bootstrapping python (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.869373] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:42.869380] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765680] -----> Installing binaries (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765717] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765723] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765728] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765743] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:47.765907] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.450951] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.451002] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.451156] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.875585] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.875676] -----> Creating runtime environment (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877582] NODE_ENV=production (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877643] NODE_HOME=/tmp/contents1206866526/deps/0/node (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877696] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877736] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877775] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877813] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877848] -----> Building dependencies (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877886] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:50.877919] Rebuilding any native modules (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:51.470303] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:51.535719] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.082339] up to date in 457ms (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.082812] 4 packages are looking for funding (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.082952] run `npm fund` for details (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:37:52.809523] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.692872] Exit status 0 (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.692961] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.693020] Uploading droplet... (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.693058] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:02.716560] Uploaded build artifacts cache (224B) (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:03.509065] Creating droplet for app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.575501] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.599354] Uploading complete (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.910880] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.910940] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:04.959385] Staging complete for build 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:07.665581] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 47b8f286-85a7-4acd-88de-22a7b205ec9f (STDOUT, STG)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:09.640726] Updated app with guid 9cc93d67-5975-46ee-9565-f87b9c73ed34 ({:droplet_guid=>"88de6c56-17dd-45f1-923b-2dbf088d7c2e"}) (STDOUT, API)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:10.208205] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 831350c9-87e3-4179-b672-08a4922d1e1f (STDOUT, CELL)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:11.098780] Security group rules were updated (STDOUT, CELL)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:11.506681] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 831350c9-87e3-4179-b672-08a4922d1e1f (STDOUT, CELL)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:16.152857] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:16.376742] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:16.955876] > start (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:16.955918] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.124888] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125774] { (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125804] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125808] { (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125813] "name": "tasktracker-db", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125818] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125820] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125822] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125829] "schema": "F6D4AED6D00541B1AFBED41404147450", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125834] "database_id": "ad4d647a-9fdf-48e4-b5af-66814c282381", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125842] "user": "F6D4AED6D00541B1AFBED41404147450_44MKA5UT3YIWD2U8BONFC83XV_RT", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125849] "hdi_user": "F6D4AED6D00541B1AFBED41404147450_44MKA5UT3YIWD2U8BONFC83XV_DT" (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125853] }, (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125858] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125866] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125870] "database", (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125875] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125878] ] (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125882] } (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125891] ] (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.125895] } (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.604225] @sap/hdi-deploy, version 5.7.0 (mode default), server version 4.00.000.00.1782807759 (4.0.0.0), cloud version 2026.14.9, node version 24.15.0, HDI version 1016, container API version 1007 (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.604309] Deployment started at 2026-07-11 15:38:17 (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.604544] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.625167] No ignore file at /home/vcap/app/.hdiignore. (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.625572] Collecting files... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.629764] Collecting files... ok (0s 4ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.629808] 3 directories collected (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.629906] 15 files collected (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.629963] 0 reusable modules collected (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.630071] Target service: tasktracker-db (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.876829] Previous build with request ID 14 finished at 2026-07-11T15:12:51.787 with status Committed and message: Make succeeded (0 warnings): 15 files deployed (effective 18), 0 files undeployed (effective 0), 0 dependent files redeployed. (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.876974] Processing revoke files... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.877191] Processing revoke files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.877450] Processing grants files... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.877622] Processing grants files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.881291] Preprocessing files... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.881708] Preprocessing files... ok (0s 1ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.881924] Connecting to the container "F6D4AED6D00541B1AFBED41404147450"... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.962565] Connecting to the container "F6D4AED6D00541B1AFBED41404147450"... ok (0s 80ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:17.962659] Locking the container "F6D4AED6D00541B1AFBED41404147450"... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.204468] Locking the container "F6D4AED6D00541B1AFBED41404147450"... ok (0s 242ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.204500] Synchronizing files with the container "F6D4AED6D00541B1AFBED41404147450"... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.587467] Deleting files... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.768569] Deleting files... ok (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.768628] Writing files... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:19.677#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38283#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.768921] Writing 3 items (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.973413] Writing files... ok (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.973457] Synchronizing files with the container "F6D4AED6D00541B1AFBED41404147450"... ok (0s 769ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.973918] added files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.973941] modified files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.973943] deleted files: [] (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.974029] 0 modified or added files are scheduled for deploy based on delta detection (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.974291] 0 deleted files are scheduled for undeploy based on delta detection (filtered by undeploy allowlist) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.974405] 0 files are scheduled for deploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.974418] 0 files are scheduled for undeploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:18.974503] Deploying to the container "F6D4AED6D00541B1AFBED41404147450"... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.344900] Starting make in the container "F6D4AED6D00541B1AFBED41404147450" with 0 files to deploy, 0 files to undeploy... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.344966] Disabling table replication for the container schema "F6D4AED6D00541B1AFBED41404147450"... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.349643] Disabling table replication for the container schema "F6D4AED6D00541B1AFBED41404147450"... ok (0s 15ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.349689] Migrating libraries... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.350773] Migrating libraries... ok (0s 14ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.350847] Making... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.350993] Preparing... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.351019] Preparing... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.351100] Preparing the make transaction... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.351736] Preparing the make transaction... ok (0s 25ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.351753] Calculating dependencies... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357535] Expanding... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357590] Expanding... ok (0s 5ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357619] Precompiling... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357774] Precompiling... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357810] Merging... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357826] Merging... ok (0s 1ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357829] Calculating dependencies... ok (0s 6ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357879] No make necessary (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.357969] Making... ok (0s 86ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.358038] Enabling table replication for the container schema "F6D4AED6D00541B1AFBED41404147450"... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.358118] Enabling table replication for the container schema "F6D4AED6D00541B1AFBED41404147450"... ok (0s 10ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.358207] Starting make in the container "F6D4AED6D00541B1AFBED41404147450" with 0 files to deploy, 0 files to undeploy... ok (0s 134ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.358799] Deploying to the container "F6D4AED6D00541B1AFBED41404147450"... ok (0s 384ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.359238] No default-access-role handling needed; global role "F6D4AED6D00541B1AFBED41404147450::access_role" will not be adapted (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.359422] Unlocking the container "F6D4AED6D00541B1AFBED41404147450"... (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.360307] Unlocking the container "F6D4AED6D00541B1AFBED41404147450"... ok (0s 1ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.360603] Deployment to container F6D4AED6D00541B1AFBED41404147450 done [Deployment ID: none]. (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.365830] Deployment ended at 2026-07-11 15:38:19 (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.366555] (2s 358ms) (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.393449] npm notice (STDERR, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.393484] npm notice New major version of npm available! 11.12.1 -> 12.0.1 (STDERR, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.393489] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.1 (STDERR, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.393493] npm notice To update run: npm install -g npm@12.0.1 (STDERR, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.393495] npm notice (STDERR, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:19.538111] Exit status 0 (STDOUT, APP/TASK/deploy)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:20.513552] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 831350c9-87e3-4179-b672-08a4922d1e1f (STDOUT, CELL)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:20.513596] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 831350c9-87e3-4179-b672-08a4922d1e1f (STDOUT, CELL)#
+#2026 07 11 15:38:29.731#Z#DEBUG#5cfa2e5b-7d3e-11f1-9b63-eeee0a9256e0.tasktracker-db-deployer#flowable-async-job-executor-thread-38295#
+[PollExecuteTaskStatusExecution] 9cc93d67-5975-46ee-9565-f87b9c73ed34 [2026-07-11T15:38:23.253519] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 831350c9-87e3-4179-b672-08a4922d1e1f (STDOUT, CELL)#
